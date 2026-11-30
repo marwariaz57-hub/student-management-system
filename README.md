@@ -1,5 +1,7 @@
 # CampusDesk — Student Management System
 
+🚀 [OPEN LIVE APP](https://marwariaz57-hub.github.io/student-management-system/)
+
 A responsive student-management dashboard built with HTML, CSS and vanilla JavaScript.
 
 ## Features
