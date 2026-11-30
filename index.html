@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A student management dashboard built with HTML, CSS and JavaScript.">
+<title>CampusDesk | Student Management</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar"><a class="brand" href="#"><span class="brand-mark">C</span> CampusDesk</a><p class="nav-label">WORKSPACE</p><a class="nav-link active" href="#">▦ &nbsp; Students</a><div class="sidebar-note"><b>Stay organized</b><p>Keep student information together in one simple dashboard.</p></div><div class="sidebar-footer">Student Management System<br><span>Portfolio project</span></div></aside>
+<main class="main">
+<header class="topbar"><div><p class="crumb">Workspace / Students</p><h1>Student Management</h1></div><div class="avatar">A</div></header>
+<section class="welcome"><div><p class="eyebrow">STUDENT DIRECTORY</p><h2>Manage your students</h2><p class="subheading">Add, update, search and organize student records.</p></div><button class="primary" id="add-btn">＋ Add student</button></section>
+<section class="stats">
+<article class="stat"><span class="stat-icon violet">♙</span><div><p>Total students</p><strong id="total">0</strong></div></article>
+<article class="stat"><span class="stat-icon green">✓</span><div><p>Active students</p><strong id="active">0</strong></div></article>
+<article class="stat"><span class="stat-icon orange">▤</span><div><p>Departments</p><strong id="departments">0</strong></div></article>
+</section>
+<section class="directory"><div class="directory-head"><div><h2>All students</h2><p id="count">Showing 0 records</p></div><div class="tools"><input id="search" type="search" placeholder="Search students..."><select id="filter"><option value="all">All departments</option><option>Computer Science</option><option>Business</option><option>Engineering</option><option>Education</option><option>Other</option></select></div></div>
+<div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>STUDENT ID</th><th>DEPARTMENT</th><th>EMAIL</th><th>STATUS</th><th>ACTIONS</th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty hidden"><b>No students found</b><p>Try another search or add a student.</p></div></div>
+<div class="table-foot"><span>Records are saved in this browser.</span><button id="reset" class="text-btn">Reset demo data</button></div></section>
+<footer>CampusDesk · Built with HTML, CSS and JavaScript</footer>
+</main></div>
+<div id="backdrop" class="backdrop hidden"><section class="modal" role="dialog" aria-modal="true"><div class="modal-head"><div><p class="eyebrow">STUDENT DETAILS</p><h2 id="modal-title">Add a student</h2></div><button id="close" class="close">×</button></div>
+<form id="student-form"><input type="hidden" id="editing">
+<label>Full name<input id="name" required maxlength="60" placeholder="e.g. Ayesha Khan"></label>
+<div class="form-row"><label>Student ID<input id="student-id" required maxlength="20" placeholder="e.g. CS-2026-01"></label><label>Department<select id="department" required><option value="">Select department</option><option>Computer Science</option><option>Business</option><option>Engineering</option><option>Education</option><option>Other</option></select></label></div>
+<label>Email address<input id="email" type="email" required placeholder="student@example.com"></label>
+<label>Status<select id="status"><option>Active</option><option>Inactive</option></select></label><p id="error" class="error"></p>
+<div class="actions"><button type="button" id="cancel" class="secondary">Cancel</button><button class="primary" id="save">Save student</button></div></form></section></div>
+</body></html>
